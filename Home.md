@@ -1,1 +1,2 @@
-Welcome to the vr-game-practice wiki!
+# Welcome
+If you are here then you are cool!
