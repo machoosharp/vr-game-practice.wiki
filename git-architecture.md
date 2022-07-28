@@ -1,18 +1,19 @@
 # Main: 
-## description: 
+### description: 
 Template branch to create vr games off of.
-## Product Owner: Matthew Sharp
+### Product Owner: 
+Matthew Sharp
 
 # sandbox: 
-## description: 
+### Description: 
 Public testing ground
-## Product Owner: 
+### Product Owner: 
 William Currier
 
 # hack_and_slash: 
-## description: 
+### Description: 
 Basic sword fighting game against basic AI.
-## Product Owner: 
+### Product Owner: 
 William Currier
 
 
