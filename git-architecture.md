@@ -1,4 +1,4 @@
-# Main: 
+# main: 
 ### description: 
 Template branch to create vr games off of.
 ### Product Owner: 
